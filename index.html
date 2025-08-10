@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form Builder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Form Builder</h1>
+            <nav>
+                <button id="nav-create-btn">Create Form</button>
+                <button id="nav-my-forms-btn">My Forms</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Create Form View -->
+        <div id="create-view" class="view">
+            <div class="view-header">
+                <h2>Form Builder</h2>
+                <div>
+                    <button id="preview-btn" class="secondary">Preview</button>
+                    <button id="save-btn" class="primary">Save Form</button>
+                </div>
+            </div>
+            <input type="text" id="form-name-input" placeholder="Enter Form Name" class="form-name-input">
+            <div id="form-builder-fields" class="form-builder-fields">
+                <!-- Field configurations will be rendered here by script.js -->
+            </div>
+            <div class="add-field-panel">
+                <h3>Add New Field</h3>
+                <div id="add-field-buttons" class="add-field-buttons">
+                    <button data-type="text">Text</button>
+                    <button data-type="number">Number</button>
+                    <button data-type="textarea">Textarea</button>
+                    <button data-type="select">Select</button>
+                    <button data-type="radio">Radio</button>
+                    <button data-type="checkbox">Checkbox</button>
+                    <button data-type="date">Date</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- My Forms View -->
+        <div id="my-forms-view" class="view">
+             <div class="view-header">
+                <h2>My Saved Forms</h2>
+            </div>
+            <div id="forms-list">
+                <!-- List of saved forms will be rendered here by script.js -->
+            </div>
+        </div>
+
+        <!-- Preview View -->
+        <div id="preview-view" class="view">
+            <!-- Form preview will be rendered here by script.js -->
+        </div>
+    </main>
+
+    <!-- Modal for Save Form Name -->
+    <div id="save-modal" class="modal">
+        <div class="modal-content">
+            <h3>Save Form</h3>
+            <p>Please enter a name for your form.</p>
+            <input type="text" id="modal-form-name-input" placeholder="Form Name">
+            <div class="modal-actions">
+                <button id="modal-cancel-btn" class="secondary">Cancel</button>
+                <button id="modal-save-btn" class="primary">Save</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
